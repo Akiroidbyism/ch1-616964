@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f6b5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="中1ふくしゅう">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>中1ふくしゅう｜5教科 毎日10分</title>
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brand"><span class="logo">中1</span><span class="bt">ふくしゅう</span></div>
+    <div class="top-right"><span id="countdown" class="chip"></span><button id="btnSettings" class="icon-btn" aria-label="設定">⚙</button></div>
+  </header>
+  <main id="view"><p class="muted" style="padding:20px;text-align:center">よみこみ中…</p></main>
+  <nav id="tabs">
+    <button data-tab="home" class="on"><i>🏠</i><span>ホーム</span></button>
+    <button data-tab="learn"><i>📚</i><span>学習</span></button>
+    <button data-tab="video"><i>🎬</i><span>動画</span></button>
+    <button data-tab="mock"><i>📝</i><span>模試</span></button>
+    <button data-tab="record"><i>📈</i><span>記録</span></button>
+    <button data-tab="ref"><i>📖</i><span>参考書</span></button>
+  </nav>
+</div>
+<div id="overlay" hidden></div>
+<div id="toast" hidden></div>
+<script src="videos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

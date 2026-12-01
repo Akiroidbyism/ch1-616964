@@ -1,0 +1,17 @@
+{
+  "name": "中1ふくしゅう｜5教科 毎日10分",
+  "short_name": "中1ふくしゅう",
+  "description": "中学1年の5教科を2月末までに全部ふくしゅうする毎日学習アプリ",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f6b5c",
+  "theme_color": "#0f6b5c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
